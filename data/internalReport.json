@@ -1,5 +1,19 @@
 [
   {
+    "timestamp": "2026/11/30 21:06:48",
+    "userId": "Ueeb71cdf3b0c77ffb851a91ddda50c53",
+    "nickname": "miho",
+    "siteName": "鬼まち子ども食堂",
+    "siteURL": "",
+    "eventDate": "2026/11/21 00:00:00",
+    "eventType": "子ども食堂（会食）",
+    "adults": 12,
+    "children": 18,
+    "staff": 2,
+    "internalComments": "今回はお弁当を用意し、\n参加した皆さんで一緒に食事を楽しみました。\n和やかな雰囲気の中、\n会話も弾み\n笑顔あふれる時間となりました。",
+    "githubUrl": ""
+  },
+  {
     "timestamp": "2026/11/30 21:02:50",
     "userId": "Ueeb71cdf3b0c77ffb851a91ddda50c53",
     "nickname": "miho",
