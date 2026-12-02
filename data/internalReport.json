@@ -1,5 +1,19 @@
 [
   {
+    "timestamp": "2026/12/02 09:52:12",
+    "userId": "Ud8bc563c681e42b5bb19d0155ab8f431",
+    "nickname": "Jumps",
+    "siteName": "いちいちいちパントリー",
+    "siteURL": "https://fs-ichikawa.org/ichikawafoodbank/",
+    "eventDate": "2026/11/14 00:00:00",
+    "eventType": "フードパントリー",
+    "adults": 70,
+    "children": 10,
+    "staff": 8,
+    "internalComments": "新規のご予約の方が3割ぐらいいらっしゃいました。今のところ積極的な宣伝は行っていませんが、どうやって知っているのだろう？",
+    "githubUrl": ""
+  },
+  {
     "timestamp": "2026/12/01 21:24:26",
     "userId": "U84c83c8c052812b8276dea0d6ab52978",
     "nickname": "keiyankeiyan",
